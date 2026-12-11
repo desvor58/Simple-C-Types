@@ -1,9 +1,9 @@
 [package]
-name = "libsct"
+name = "Simple-C-Types"
 version = "3.9.0"
 author = "Desvor"
 license = "MIT"
-dcr-version = "0.9.5"
+dcr-version = "0.9.6"
 
 [build]
 language = "c"
@@ -12,4 +12,4 @@ compiler = "clang"
 kind = "staticlib"
 cflags = ["-Wall", "-Wextra"]
 include = ["include"]
-filename = "libsct.a"
+filename = "sct"
