@@ -30,6 +30,8 @@ void *sct_arena_alloc_aligned(sct_arena_t *arena, size_t size, size_t alignment)
 
 void *sct_arena_realloc(sct_arena_t *arena, void *ptr, size_t old_size, size_t new_size);
 
+void *sct_arena_strdup(ast_arena_t *arena, const char *str);
+
 void sct_arena_free(sct_arena_t *arena);
 
 #endif

@@ -150,6 +150,14 @@ void *sct_arena_realloc(sct_arena_t *arena, void *ptr, size_t old_size, size_t n
     return new_ptr;
 }
 
+void *sct_arena_strdup(ast_arena_t *arena, const char *str)
+{
+    size_t str_len = strlen(str);
+    char *new = sct_arena_alloc_aligned(arena, size, SCT_ARENA_DEFAULT_ALIGNMENT);
+    memcpy(new, str, str_len * sizeof(char));
+    return new;
+}
+
 void sct_arena_free(sct_arena_t *arena)
 {
     if (arena->cap < SCT_ARENA_FREE_NONALLOC_LIMIT) {

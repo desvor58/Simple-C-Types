@@ -1,6 +1,6 @@
 [package]
 name = "Simple-C-Types"
-version = "3.9.0"
+version = "3.10.0"
 author = "Desvor"
 license = "MIT"
 dcr-version = "0.9.6"
